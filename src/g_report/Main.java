@@ -24,6 +24,7 @@ public class Main extends javax.swing.JFrame {
      double tax , subTotal, totalPayment;
     public Main() {
         initComponents();
+        System.out.println("Hello,world");
     }
     
  private void calculateInvoice() {
